@@ -1,7 +1,7 @@
-<p>user-list works!</p>
-{{ names[0] }}
 <ul>
   @for (name of names; track name) {
-    <li>{{ name }}</li>
+    <li>
+      <app-user-item></app-user-item>
+    </li>
   }
 </ul>
